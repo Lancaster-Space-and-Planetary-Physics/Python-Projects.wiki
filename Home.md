@@ -1,3 +1,10 @@
 # Py&#  
 
 A write up of the solutions to each of the projects undertaken in the meetings as well as a collection of useful information for people wanting to get involved. 
+
+## Contents
+### Useful Information
+
+* [Installing Python](Installing_Python)
+
+### Projects
