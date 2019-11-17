@@ -48,6 +48,32 @@ this imports Package as a object with the same name. Now if you wish to access a
 
 `Package.foo()` 
 
+Objects are an instance of a class which can contain a variety of different computational apparatus including, but not limited to, functions, variables and data structures. This may sound like a load technical babble, and that's because it is. Essentially objects can be thought of as directories and functions (and variables, etc) can be thought of files. Inside a directory can be a mixture of sub-directories and files.
+
+Therefore, the object Package can contain another object Bar which contains a function _foo_. This function is accessed using
+
+`Package.Bar.foo()`
+
+For packages that you use often it can get tiresome to have to type out its complete name every time. It is therefore convenient to import these with an alias
+
+`import Package as pg`
+
+functions can then be accessed by using the alias rather than the complete package name
+
+`pg.foo()` 
+
+Occasionally it is desirable to empty the contains of a package into the main namespace, this means that functions (etc) will be accessible without having to call the object first in which they are contained. This can be done by importing the package with
+
+`from Package import *`
+
+then using the function simply as
+
+`foo()`
+
+If you only require a particular item from the object then it can be brought into the main namespace using
+
+`from Package import foo`
+
 ## Useful Packages
 ### Native
 * [math](https://docs.python.org/3/library/math.html#module-math) - provides access to the mathematical functions defined by the C standard
