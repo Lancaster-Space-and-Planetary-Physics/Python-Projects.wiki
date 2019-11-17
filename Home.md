@@ -5,6 +5,7 @@ A write up of the solutions to each of the projects undertaken in the meetings a
 ## Contents
 ### Useful Information
 
+**Python**
 * [Installing Python](Installing-Python)
 
 ### Projects
