@@ -49,5 +49,17 @@ this imports Package as a object with the same name. Now if you wish to access a
 `Package.foo()` 
 
 ## Useful Packages
+### Native
+* [math](https://docs.python.org/3/library/math.html#module-math) - provides access to the mathematical functions defined by the C standard
+* [pickle](https://docs.python.org/3/library/pickle.html#module-pickle) - implements binary protocols for serializing and de-serializing a Python object structure
+* [random](https://docs.python.org/3/library/random.html#module-random) - implements pseudo-random number generators for various distributions
+* [sys](https://docs.python.org/3/library/sys.html#module-sys) - provides access to some variables used or maintained by the interpreter and to functions that interact strongly with the interpreter
 
-_**-Under Construction-**_
+### Community
+* [NumPy](https://numpy.org/) - fundamental package for scientific computing with Python
+* [SciPy](https://www.scipy.org/scipylib/index.html) - efficient numerical routines such as routines for numerical integration, interpolation, optimization, linear algebra and statistics
+* [Matplotlib](https://matplotlib.org/) - plotting library
+* [Pandas](https://pandas.pydata.org/) - open source, BSD-licensed library providing high-performance, easy-to-use data structures and data analysis tools 
+
+
+
