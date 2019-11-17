@@ -11,6 +11,6 @@ A write up of the solutions to each of the projects undertaken in the meetings a
 
 #### Git
 
-* Installing Git
+* [Installing Git](Installing-Git)
 
 ### Projects
