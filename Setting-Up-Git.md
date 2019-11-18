@@ -8,6 +8,11 @@ First, ensure you are in the directory that you want the project repo to be pull
 
 where URL is the address of the repo. 
 
+Once you have cloned the repo change directory into it. Assuming you have not already configured your user profile for git globally you will need to add a name and email to the config. This can be done using
+
+`git config --local user.email "Email"` <br />
+`git config --local user.name "Name"`
+
 _**-Under Construction-**_
 
   
