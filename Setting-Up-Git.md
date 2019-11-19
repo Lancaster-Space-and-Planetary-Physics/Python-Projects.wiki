@@ -13,6 +13,20 @@ Once you have cloned the repo change directory into it. Assuming you have not al
 `git config --local user.email "Email"` <br />
 `git config --local user.name "Name"`
 
+Cloning the repo from the origin will pull down the branch attached to the head, usually the master branch. You can check which branches you a copy of on your local terminal using 
+
+`git branch`
+
+If you want to check what branches there are available at the origin use
+
+`git branch --remote`
+
+To change to a different branch
+
+`git checkout NewBranch`
+
+if the new branches name matches one available at the origin then git will automatically sync the local one to it.
+
 _**-Under Construction-**_
 
   
