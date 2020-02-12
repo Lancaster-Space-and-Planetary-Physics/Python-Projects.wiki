@@ -17,3 +17,4 @@ A write up of the solutions to each of the projects undertaken in the meetings a
 ### Projects
 
 * [Recreating John Snow's Ghost Map](Recreating-John-Snow's-Ghost-Map)
+* [Elevation Mapping](Elevation-Mapping)
