@@ -1,7 +1,8 @@
 # Python Basics
 
 1. [Defining Variables](#Defining-Variables)
-2. [Operations](#Operations)
+2. [Numeric Operations](#Operations)
+3. [Lists & Array](#Lists--Arrays)
 
 ## Defining Variables
 
@@ -26,7 +27,7 @@ b = float(4)
 
 This has assigned 3 to a as an integer and 4 to b as a float.
 
-## Operations
+## Numeric Operations
 
 Now we have some variables defined we can start to use them in some operations. Let us start with some basic addition, which is performed using the addition operator `+`.
 
@@ -37,7 +38,7 @@ print(b+c)
 >>> 9
 ```
 
-In the example above the print function has been utilised to return the result of the operation to the console. If you wished to store the result in another variable rather than returning it this can be done by treating the operation as the data and assigning it as shown before.
+In the example above the `print()` function has been utilised to return the result of the operation to the console. If you wished to store the result in another variable rather than returning it this can be done by treating the operation as the data and assigning it as shown before.
 
 ```python
 A = a+b
@@ -45,4 +46,35 @@ print(A)
 >>> 7
 ```
 
+Of course we need more numerical operators than just addition and these are provided. Subtraction, multiplication and division are shown respectively below, using the print function to return the result directly to the console.
+
+```python
+print(b-a)
+>>> 1
+print(a*b)
+>>> 12
+print(a/3)
+>>> 1.0
+```
+
+Numeric operations can be combined in a single line to construct more complex equations, an important note at this point is that Python follows standard arithmetic ordering. A combination of several numerical operators is demonstrated.
+
+```python
+print(a+b*c) 
+>>> 24
+print(a*b+c)
+>>> 17
+print(a*b/c)
+>>> 2.4
+```
+
+It is also possible to utilise exponents.
+
+```python
+print(a**b)
+>>> 81
+```
+
+### Lists & Arrays
  
+_**-Under Construction-**_
