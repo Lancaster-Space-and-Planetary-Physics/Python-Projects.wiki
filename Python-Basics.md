@@ -2,7 +2,7 @@
 
 1. [Defining Variables](#Defining-Variables)
 2. [Numeric Operations](#Operations)
-3. [Lists & Array](#Lists--Arrays)
+3. [Lists & Arrays](#Lists--Arrays)
 
 ## Defining Variables
 
@@ -75,6 +75,36 @@ print(a**b)
 >>> 81
 ```
 
-### Lists & Arrays
+## Lists & Arrays
  
+Assigning single pieces of data to variables is useful for computing equations, but often we find ourselves dealing with large data sets where it would not be continent to store every element in a unique variable. In these cases python has a number of data-types to allow for collections of data to be stored in a single variable. The most often used data-type is a list. Lists have many properties that make them the favorable data-type when dealing with collections of data, the first of these is that the order the data is stored (or indexed) is both ordered and changeable. Additionally lists can be multi-dimensional, allowing for layers of data to be stored. Because Python is a proper, grown up programming language indexes start at 0, so the first element in a list is accessed using the index `0`. 
+
+Let us construct a list of the positive single digit natural numbers. This is done by opening the variable you wish to assign the list to in the same way as you would for a number. The list data-type is called by placing square brackets are the values forming the collection, each element separated with a comma.
+
+```python
+A = [1,2,3,4,5,6,7,8,9]
+```
+
+Individual elements in the list can be accessed by placing square brackets after the variable name and putting the index of the element you want in those brackets. You can also use negative numbers to access elements, but this reverses the order of the list. Therefore, index `-1` would return the final element of your list, `-2` the penultimate element, etc.
+
+```python
+print(A[0])
+>>> 1
+print(A[5])
+>>> 6
+print(A[-1])
+>>> 9
+```
+
+Sub-collections of data can be returned from the larger data set by slicing the list. This is done by placing a range in the square brackets next to the variables with a colon, returning a list containing the values from the first index to the, but not including, final index of the range. Leaving the value before the colon empty will return all values up to the final indicated index and leaving the value empty after the colon returns all values after the index. Just putting a colon will act as a wildcard and return all values.
+
+```python
+print(A[3:5])
+>>> [4, 5] 
+print(A[:4])
+>>> [1, 2, 3, 4]
+print(A[5:])
+>>> [6, 7, 8, 9]
+```
+
 _**-Under Construction-**_
