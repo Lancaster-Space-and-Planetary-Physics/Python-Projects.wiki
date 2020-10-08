@@ -3,6 +3,8 @@
 1. [Defining Variables](#Defining-Variables)
 2. [Numeric Operations](#Operations)
 3. [Lists & Arrays](#Lists--Arrays)
+   * [Methods](#Methods)
+   * [Slicing](#Slicing)
 
 ## Defining Variables
 
@@ -95,6 +97,31 @@ print(A[5])
 print(A[-1])
 >>> 9
 ```
+
+### Methods
+
+Lists and arrays both have a number of in-built methods which allow for simple operations to be performed upon themselves. These methods are accessed by placing a `.` after the name of the variable containing your list or array, then by putting the name of the method you wish to access, followed by parentheses which in some cases contain addition arguments. This tutorial will not contain a complete list of all methods, but rather take a look at some of the most useful ones.
+
+The first method we shall examine is `append()`. This allows us to add a new item to the end of a list or array. It is important to note that by using methods it is not necessary to assign a new variable to the operation, the action will be directly performed on the dataset already contained within the variable specified.
+
+```python
+A.append(10)
+print(A)
+>>> [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+```
+
+Next, the `copy()` method is shown. Whilst this method might seem redundant it does have an important role, this is because directly assigning a new variable name to an existing list (i.e. `B = A`) returns a reference to the original. Hence, if the original list is altered the list in the new variable will also be changed. Therefore, the copy method is utilised to return a shallow copy of the original list.
+
+```python
+B = A.copy()
+print(B)
+>>> [1, 2, 3, 4, 5, 6, 7, 8, 9]
+```
+
+* `pop()`
+* `remove()`
+
+### Slicing
 
 Sub-collections of data can be returned from the larger data set by slicing the list. This is done by placing a range in the square brackets next to the variables with a colon, returning a list containing the values from the first index to the, but not including, final index of the range. Leaving the value before the colon empty will return all values up to the final indicated index and leaving the value empty after the colon returns all values after the index. Just putting a colon will act as a wildcard and return all values.
 
