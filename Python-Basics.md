@@ -118,8 +118,24 @@ print(B)
 >>> [1, 2, 3, 4, 5, 6, 7, 8, 9]
 ```
 
-* `pop()`
-* `remove()`
+To remove items from your list or array a couple of different methods are provided. The `pop()` method removes an item by specifying its index and returns it. Alternatively you can choose to use the method without specifying an index, in which case the final item from you dataset shall be removed and returned.
+
+```python
+A.pop(4)
+>>> 5
+A.pop()
+>>> 9 
+print(A)
+>>> [1, 2, 3, 4, 6, 7, 8]
+```
+
+Alternatively, the `remove()` method is provided in order to remove items from a dataset by their values. The method takes a value as a argument and will remove the first element from a list or array with that value.
+
+```python
+A.remove(4)
+print(A)
+>>>[1, 2, 3, 5, 6, 7, 8, 9]
+``` 
 
 ### Slicing
 
