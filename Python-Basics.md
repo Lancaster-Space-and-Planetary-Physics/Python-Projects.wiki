@@ -5,6 +5,7 @@
 3. [Lists & Arrays](#Lists--Arrays)
    * [Methods](#Methods)
    * [Slicing](#Slicing)
+4. [Loops](#Loops)
 
 ## Defining Variables
 
@@ -149,5 +150,7 @@ print(A[:4])
 print(A[5:])
 >>> [6, 7, 8, 9]
 ```
+
+## Loops
 
 _**-Under Construction-**_
